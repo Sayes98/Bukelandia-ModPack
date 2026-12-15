@@ -1,0 +1,13 @@
+name = "DisenchantingForge"
+filename = "Disenchanting-neoforge-1.21.1-2.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a11e6bc28d20b24d8bcb79e2965f79eaba7fc43a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7830765
+project-id = 358578
