@@ -21,6 +21,11 @@ hash = "2cda5ced05ebc1bd842487b00095048954cab90e1d5d8cf3842f4ed4e7ffdae4"
 metafile = true
 
 [[files]]
+file = "mods/atomicstrykers-infernal-mobs.pw.toml"
+hash = "f977244da673b429f90607107a6f9c45f7e7dc0ff08f3dcaf8f2a8a8570a7587"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
@@ -74,10 +79,6 @@ metafile = true
 file = "mods/gravestone-mod.pw.toml"
 hash = "6bb2c2ee340c3c55c54b4a10759f2da2ed725998ba70d58176b2e618ba600ee5"
 metafile = true
-
-[[files]]
-file = "mods/infernalmobs-1.21.1.3NF.jar"
-hash = "331ce9d68ca4b1358368a825532666a8cf3ca2a0de2f09c953ebe8ba86b58738"
 
 [[files]]
 file = "mods/irisshaders.pw.toml"
