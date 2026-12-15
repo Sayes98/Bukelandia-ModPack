@@ -6,10 +6,6 @@ hash = "65f6753a4695683741492493fc15a189c7ad118fa87c2646e3c331e847124855"
 metafile = true
 
 [[files]]
-file = "mods/armory-neoforge-1.5.2+1.21.1 (1).jar"
-hash = "a5761d15b87b1e7b286fb4dd7c965623173147f89e457a5a3803e5646d51e478"
-
-[[files]]
 file = "mods/armory-rpg-series.pw.toml"
 hash = "c3f5d6a8b77840e60181b039bbfafa88415815aaf8acdfb1bfbbd484db8d0254"
 metafile = true
@@ -78,6 +74,10 @@ metafile = true
 file = "mods/gravestone-mod.pw.toml"
 hash = "6bb2c2ee340c3c55c54b4a10759f2da2ed725998ba70d58176b2e618ba600ee5"
 metafile = true
+
+[[files]]
+file = "mods/infernalmobs-1.21.1.3NF.jar"
+hash = "331ce9d68ca4b1358368a825532666a8cf3ca2a0de2f09c953ebe8ba86b58738"
 
 [[files]]
 file = "mods/irisshaders.pw.toml"
