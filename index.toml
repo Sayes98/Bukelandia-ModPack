@@ -61,6 +61,11 @@ hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
+file = "mods/disenchantingforge.pw.toml"
+hash = "3c0146580fd146538330c442dd539fefe434c40ef0966a157ab8862f8549a50e"
+metafile = true
+
+[[files]]
 file = "mods/fauna-engine.pw.toml"
 hash = "280fc090707da26e1fb27a3ac7bfa9ceea8f31998de341b8693b634522172a33"
 metafile = true
