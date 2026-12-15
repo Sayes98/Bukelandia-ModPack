@@ -81,6 +81,11 @@ hash = "6bb2c2ee340c3c55c54b4a10759f2da2ed725998ba70d58176b2e618ba600ee5"
 metafile = true
 
 [[files]]
+file = "mods/health-indicator-txf.pw.toml"
+hash = "4ee0b27c11e8dc27f615275eabe66b49ef148136f678a26f8ac9095d54686acc"
+metafile = true
+
+[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "763ed0c115b2b9a1e37e38cb153748c9c3f3c31869fd3d56acfaad54c63e78af"
 metafile = true
