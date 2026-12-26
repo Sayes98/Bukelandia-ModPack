@@ -1,0 +1,13 @@
+name = "Paint Anything"
+filename = "paint_anything-0.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4c1a713839d298554e957d45c12f53b490bdde4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9018627
+project-id = 1719337
