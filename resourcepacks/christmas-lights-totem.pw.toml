@@ -1,0 +1,13 @@
+name = "Christmas Lights Totem"
+filename = "Christmas-Totem-1.0-1.20-1.21.8.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "285d4bd5a296c8d84758b5198a1b73f7882a137a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9796662
+project-id = 1828885
