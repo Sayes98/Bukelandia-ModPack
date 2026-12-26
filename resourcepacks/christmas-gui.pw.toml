@@ -1,0 +1,13 @@
+name = "Christmas GUI"
+filename = "Christmas GUI [1.21.X].zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e148f0396fdb9be7c307d6684a21e6a607a0131e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9052732
+project-id = 1152070
