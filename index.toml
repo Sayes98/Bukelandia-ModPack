@@ -213,3 +213,8 @@ metafile = true
 file = "mods/yungs-better-nether-fortresses-neoforge.pw.toml"
 hash = "e467ffe83dd4e8d2d64f41d46067ddf52d0ca6f3271c56e5858829c15def3e3e"
 metafile = true
+
+[[files]]
+file = "resourcepacks/christmas-lights-totem.pw.toml"
+hash = "0248bec59f7ce9511f68090753b9dbad5d14d7bf439b47f1d589b32138e0e21a"
+metafile = true
