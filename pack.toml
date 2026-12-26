@@ -1,0 +1,13 @@
+name = "Bukelandia"
+author = "Sayes"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d005a4ff1c7c9e21f4122195e288ed976a7602f2ca91214cf843e352d320a1b4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

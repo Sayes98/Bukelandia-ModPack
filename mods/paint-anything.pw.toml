@@ -1,0 +1,13 @@
+name = "Paint Anything"
+filename = "paint_anything-0.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5bNrB4sH/versions/4PS33cgv/paint_anything-0.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "d56a01589a4c24173e9e4e94fa3db2dc24c7fec3d84071abd8195625206bc4c386c192752482031597f1ed1b4931f8e5415b5405fbd1f88568d9378663b490aa"
+
+[update]
+[update.modrinth]
+mod-id = "5bNrB4sH"
+version = "4PS33cgv"

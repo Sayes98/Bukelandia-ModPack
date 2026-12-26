@@ -1,0 +1,13 @@
+name = "FPS Monitor"
+filename = "FPS-Monitor-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "34b55854486c8165b7cb01bbf36d2592e3ff97f3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9325328
+project-id = 548447
