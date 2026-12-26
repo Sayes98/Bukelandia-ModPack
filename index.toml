@@ -223,6 +223,11 @@ hash = "e467ffe83dd4e8d2d64f41d46067ddf52d0ca6f3271c56e5858829c15def3e3e"
 metafile = true
 
 [[files]]
+file = "resourcepacks/christmas-gui.pw.toml"
+hash = "0d04b66f225cb33c95b908ee901958521d30c9cde2c916f99cba25712671ef45"
+metafile = true
+
+[[files]]
 file = "resourcepacks/christmas-lights-totem.pw.toml"
 hash = "0248bec59f7ce9511f68090753b9dbad5d14d7bf439b47f1d589b32138e0e21a"
 metafile = true
