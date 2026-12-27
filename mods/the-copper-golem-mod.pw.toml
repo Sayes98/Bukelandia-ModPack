@@ -1,0 +1,13 @@
+name = "The Copper Golem Mod!"
+filename = "copper_golem_mod-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cs9ppRPa/versions/6zd9yAXO/copper_golem_mod-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "eaf2dffb5f305d5db17e9a4be6d4e4ea0ba74baddfc687f36aa606641633ffedda39de5c61b1b53877cadbdac9fe12f10bab6a60c5e725d568ebcb84f9f71559"
+
+[update]
+[update.modrinth]
+mod-id = "Cs9ppRPa"
+version = "6zd9yAXO"
