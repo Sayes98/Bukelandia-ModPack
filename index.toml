@@ -40,6 +40,11 @@ hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
 metafile = true
 
 [[files]]
+file = "mods/caelus.pw.toml"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
 metafile = true
@@ -65,7 +70,7 @@ hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -76,6 +81,11 @@ metafile = true
 [[files]]
 file = "mods/disenchantingforge.pw.toml"
 hash = "3c0146580fd146538330c442dd539fefe434c40ef0966a157ab8862f8549a50e"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
