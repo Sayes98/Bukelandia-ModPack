@@ -35,6 +35,11 @@ hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
 
 [[files]]
+file = "mods/better-loot.pw.toml"
+hash = "a95ad2593708b55c7eba1d7250efa62e3a4cc9ee463d8fad62b04c8dbcf918c1"
+metafile = true
+
+[[files]]
 file = "mods/book-of-dragons.pw.toml"
 hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
 metafile = true
