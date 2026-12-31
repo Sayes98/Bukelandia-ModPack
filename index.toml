@@ -30,11 +30,6 @@ hash = "f977244da673b429f90607107a6f9c45f7e7dc0ff08f3dcaf8f2a8a8570a7587"
 metafile = true
 
 [[files]]
-file = "mods/backport-copper-age.pw.toml"
-hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
-metafile = true
-
-[[files]]
 file = "mods/balm.pw.toml"
 hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
@@ -60,6 +55,11 @@ hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
 metafile = true
 
 [[files]]
+file = "mods/chest-organiser.pw.toml"
+hash = "c88542bf64b366d4b128258f13da508882ddda12888e14096f583f201e00fdcc"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "22286fa216349c0767808903a0a38662857d2adee54950a18cbf26c167a06029"
 metafile = true
@@ -68,10 +68,6 @@ metafile = true
 file = "mods/clumps.pw.toml"
 hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
 metafile = true
-
-[[files]]
-file = "mods/copperagebackport-neoforge-1.21.1-0.1.4.jar"
-hash = "1cd0007d427be712d303f5a6f8084c67a2635f02e686e8c9c824cc1dcfdfa272"
 
 [[files]]
 file = "mods/cristel-lib.pw.toml"

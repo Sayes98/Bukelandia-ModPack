@@ -1,0 +1,13 @@
+name = "Chest Organizer"
+filename = "chestorganizer-neoforge-1.21.1-2.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ab82547ad02dbe9bc5b9d716f4f397826e213cf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10741402
+project-id = 1507493
