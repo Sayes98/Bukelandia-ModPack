@@ -30,6 +30,11 @@ hash = "f977244da673b429f90607107a6f9c45f7e7dc0ff08f3dcaf8f2a8a8570a7587"
 metafile = true
 
 [[files]]
+file = "mods/backport-copper-age.pw.toml"
+hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
@@ -65,6 +70,10 @@ hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
 metafile = true
 
 [[files]]
+file = "mods/copperagebackport-neoforge-1.21.1-0.1.4.jar"
+hash = "1cd0007d427be712d303f5a6f8084c67a2635f02e686e8c9c824cc1dcfdfa272"
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "c76891545fb28fbcd2c280cf451ad98a463f8a17a50e0eee8a33b3b410743711"
 metafile = true
@@ -76,11 +85,6 @@ hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
-metafile = true
-
-[[files]]
-file = "mods/decorationx-christmas.pw.toml"
-hash = "4924b7063e7596dbc32ac95b633207307a5bcba31c32f89987b06d89a4b4367b"
 metafile = true
 
 [[files]]
@@ -149,11 +153,6 @@ hash = "ef5e19ba6a664e7d2b3d54723e3d3f05c0d9e987d807ecb899c1c2ba1a509519"
 metafile = true
 
 [[files]]
-file = "mods/paint-anything.pw.toml"
-hash = "20394085fa049a00be1b2871b5ed676f2b873161163f12fa9169f21e4659cc5b"
-metafile = true
-
-[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
 metafile = true
@@ -181,11 +180,6 @@ metafile = true
 [[files]]
 file = "mods/spell_engine-neoforge-1.10.9+1.21.1.jar"
 hash = "d8187fb166373eaaa61984e2bc5b5ef24501701fafb9bf73c8be822dbd5f026e"
-
-[[files]]
-file = "mods/the-copper-golem-mod.pw.toml"
-hash = "d5c45eb26764dbf4c34b5abe5603a94a236b5a25c456e40d9026dffc609391af"
-metafile = true
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
